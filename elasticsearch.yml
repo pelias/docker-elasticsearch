@@ -10,3 +10,6 @@ xpack.security.enabled: false
 
 # avoid downloading GeoIP databases on startup, pelias doesn't use them
 ingest.geoip.downloader.enabled: false
+
+# parallel collection forks query phase work onto the search thread pool, causing rejections under concurrent load
+search.query_phase_parallel_collection_enabled: false
